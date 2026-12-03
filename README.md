@@ -1,4 +1,4 @@
-# Cat Image Classification: Project Overview  
+# Felis Species Classification: Project Overview  
 This project builds a deep learning model to automatically classify various cat (Felis) species from their images.
 
 - Utilizing the Felis Taxonomy Image Classification dataset from Kaggle.
